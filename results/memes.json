@@ -1,0 +1,560 @@
+[
+ {
+  "id": "trump",
+  "title": "Trump jest dziewczynką z anime",
+  "key": "טראמפ",
+  "key_pl": "Trump",
+  "n_key": 960,
+  "expected_key": 941.6228621009067,
+  "skip": 2,
+  "width": 184,
+  "where": "Księga Kapłańska, 45% księgi",
+  "terms": [
+   {
+    "term": "אנימה",
+    "pl": "anime",
+    "skip": -1103,
+    "area": 350
+   },
+   {
+    "term": "ילדה",
+    "pl": "dziewczynka",
+    "skip": 178,
+    "area": 114
+   },
+   {
+    "term": "חמודה",
+    "pl": "słodka",
+    "skip": -182,
+    "area": 78
+   },
+   {
+    "term": "קוואי",
+    "pl": "kawaii",
+    "skip": 922,
+    "area": 378
+   }
+  ]
+ },
+ {
+  "id": "bibi",
+  "title": "Netanjahu jest femboyem",
+  "key": "נתניהו",
+  "key_pl": "Netanjahu",
+  "n_key": 2142,
+  "expected_key": 2240.1213164097803,
+  "skip": -1462,
+  "width": 731,
+  "where": "Księga Powtórzonego Prawa, 12% księgi",
+  "terms": [
+   {
+    "term": "פמבוי",
+    "pl": "femboy",
+    "skip": -2191,
+    "area": 140
+   },
+   {
+    "term": "חצאית",
+    "pl": "spódniczka",
+    "skip": -5125,
+    "area": 957
+   },
+   {
+    "term": "ביבי",
+    "pl": "Bibi",
+    "skip": 2190,
+    "area": 110
+   }
+  ]
+ },
+ {
+  "id": "epstein",
+  "title": "Epstein didn't kill himself",
+  "key": "אפשטין",
+  "key_pl": "Epstein",
+  "n_key": 37,
+  "expected_key": 37.748897225198746,
+  "skip": 7822,
+  "width": 3911,
+  "where": "Księga Wyjścia, 23% księgi",
+  "terms": [
+   {
+    "term": "לא התאבד",
+    "pl": "nie popełnił samobójstwa",
+    "skip": null,
+    "area": null
+   },
+   {
+    "term": "נרצח",
+    "pl": "zamordowany",
+    "skip": 11743,
+    "area": 465
+   },
+   {
+    "term": "רצחו",
+    "pl": "zabili go",
+    "skip": -19549,
+    "area": 420
+   }
+  ]
+ },
+ {
+  "id": "drosnin",
+  "title": "Drosnin jest kłamcą (Tora sama to mówi)",
+  "key": "דרוסנין",
+  "key_pl": "Drosnin",
+  "n_key": 4,
+  "expected_key": 2.8411428336131634,
+  "skip": -21881,
+  "width": 21881,
+  "where": "Księga Kapłańska, 90% księgi",
+  "terms": [
+   {
+    "term": "שקרן",
+    "pl": "kłamca",
+    "skip": null,
+    "area": null
+   },
+   {
+    "term": "שקר",
+    "pl": "kłamstwo",
+    "skip": 87521,
+    "area": 189
+   },
+   {
+    "term": "רמאי",
+    "pl": "oszust",
+    "skip": -43764,
+    "area": 56
+   },
+   {
+    "term": "ספר",
+    "pl": "książka",
+    "skip": -87526,
+    "area": 240
+   }
+  ]
+ },
+ {
+  "id": "ai",
+  "title": "Sztuczna inteligencja przejmie władzę",
+  "key": "מלאכותית",
+  "key_pl": "sztuczna",
+  "n_key": 12,
+  "expected_key": 9.677767980405891,
+  "skip": 2495,
+  "width": 2495,
+  "where": "Księga Liczb, 92% księgi",
+  "terms": [
+   {
+    "term": "בינה",
+    "pl": "inteligencja",
+    "skip": 2495,
+    "area": 133
+   },
+   {
+    "term": "תשלוט",
+    "pl": "będzie rządzić",
+    "skip": null,
+    "area": null
+   },
+   {
+    "term": "קלוד",
+    "pl": "Claude",
+    "skip": 14970,
+    "area": 38
+   },
+   {
+    "term": "עולם",
+    "pl": "świat",
+    "skip": 7490,
+    "area": 272
+   }
+  ]
+ },
+ {
+  "id": "bitcoin",
+  "title": "Bitcoin to the moon",
+  "key": "ביטקוין",
+  "key_pl": "Bitcoin",
+  "n_key": 4,
+  "expected_key": 3.7579355088733095,
+  "skip": -170,
+  "width": 170,
+  "where": "Księga Rodzaju, 58% księgi",
+  "terms": [
+   {
+    "term": "ירח",
+    "pl": "Księżyc",
+    "skip": -169,
+    "area": 44
+   },
+   {
+    "term": "קנה",
+    "pl": "kupuj",
+    "skip": 340,
+    "area": 54
+   },
+   {
+    "term": "עשיר",
+    "pl": "bogaty",
+    "skip": -179,
+    "area": 196
+   }
+  ]
+ },
+ {
+  "id": "musk",
+  "title": "Musk poleci na Marsa",
+  "key": "מאסק",
+  "key_pl": "Musk",
+  "n_key": 21550,
+  "expected_key": 20961.975716727193,
+  "skip": 246,
+  "width": 123,
+  "where": "Księga Liczb, 21% księgi",
+  "terms": [
+   {
+    "term": "מאדים",
+    "pl": "Mars",
+    "skip": -2,
+    "area": 208
+   },
+   {
+    "term": "טסלה",
+    "pl": "Tesla",
+    "skip": -613,
+    "area": 171
+   },
+   {
+    "term": "טיל",
+    "pl": "rakieta",
+    "skip": 247,
+    "area": 40
+   }
+  ]
+ },
+ {
+  "id": "rick",
+  "title": "Never gonna give you up",
+  "key": "אסטלי",
+  "key_pl": "Astley",
+  "n_key": 627,
+  "expected_key": 537.2238445035523,
+  "skip": 3301,
+  "width": 3301,
+  "where": "Księga Wyjścia, 54% księgi",
+  "terms": [
+   {
+    "term": "ריק",
+    "pl": "Rick",
+    "skip": -3301,
+    "area": 24
+   },
+   {
+    "term": "לעולם",
+    "pl": "nigdy",
+    "skip": 3302,
+    "area": 45
+   },
+   {
+    "term": "יוותר",
+    "pl": "odpuści",
+    "skip": -9901,
+    "area": 154
+   }
+  ]
+ },
+ {
+  "id": "flat",
+  "title": "Ziemia jest płaska",
+  "key": "שטוחה",
+  "key_pl": "płaska",
+  "n_key": 1650,
+  "expected_key": 1528.4727759783013,
+  "skip": -770,
+  "width": 770,
+  "where": "Księga Powtórzonego Prawa, 21% księgi",
+  "terms": [
+   {
+    "term": "ארץ",
+    "pl": "ziemia",
+    "skip": 1,
+    "area": 25
+   },
+   {
+    "term": "כדור",
+    "pl": "kula (zaprzeczenie?)",
+    "skip": 773,
+    "area": 80
+   },
+   {
+    "term": "קצה",
+    "pl": "krawędź",
+    "skip": -2,
+    "area": 30
+   }
+  ]
+ },
+ {
+  "id": "skibidi",
+  "title": "Skibidi toilet",
+  "key": "סקיבידי",
+  "key_pl": "skibidi",
+  "n_key": 5,
+  "expected_key": 1.9642092420950599,
+  "skip": -7739,
+  "width": 7739,
+  "where": "Księga Wyjścia, 28% księgi",
+  "terms": [
+   {
+    "term": "אסלה",
+    "pl": "sedes",
+    "skip": -30964,
+    "area": 325
+   },
+   {
+    "term": "ראש",
+    "pl": "głowa",
+    "skip": 15478,
+    "area": 57
+   }
+  ]
+ },
+ {
+  "id": "ohio",
+  "title": "Only in Ohio",
+  "key": "אוהיו",
+  "key_pl": "Ohio",
+  "n_key": 195885,
+  "expected_key": 196744.0957366509,
+  "skip": -29,
+  "width": 29,
+  "where": "Księga Rodzaju, 1% księgi",
+  "terms": [
+   {
+    "term": "מוזר",
+    "pl": "dziwne",
+    "skip": 27,
+    "area": 63
+   },
+   {
+    "term": "רק",
+    "pl": "tylko",
+    "skip": -58,
+    "area": 12
+   }
+  ]
+ },
+ {
+  "id": "shrek",
+  "title": "Shrek is love, Shrek is life",
+  "key": "שרק",
+  "key_pl": "Shrek",
+  "n_key": 2123136,
+  "expected_key": 2176899.3987082653,
+  "skip": -5,
+  "width": 79,
+  "where": "Księga Rodzaju, 32% księgi",
+  "terms": [
+   {
+    "term": "אהבה",
+    "pl": "miłość",
+    "skip": 2,
+    "area": 33
+   },
+   {
+    "term": "חיים",
+    "pl": "życie",
+    "skip": -2,
+    "area": 21
+   },
+   {
+    "term": "ביצה",
+    "pl": "bagno",
+    "skip": -5,
+    "area": 52
+   }
+  ]
+ },
+ {
+  "id": "norris",
+  "title": "Chuck Norris jest bogiem",
+  "key": "נוריס",
+  "key_pl": "Norris",
+  "n_key": 3822,
+  "expected_key": 3986.015523049036,
+  "skip": 580,
+  "width": 580,
+  "where": "Księga Rodzaju, 34% księgi",
+  "terms": [
+   {
+    "term": "צאק",
+    "pl": "Chuck",
+    "skip": 1162,
+    "area": 40
+   },
+   {
+    "term": "אלהים",
+    "pl": "Bóg",
+    "skip": 1,
+    "area": 30
+   }
+  ]
+ },
+ {
+  "id": "cats",
+  "title": "Koty rządzą internetem",
+  "key": "חתול",
+  "key_pl": "kot",
+  "n_key": 308025,
+  "expected_key": 304712.1269724987,
+  "skip": -3,
+  "width": 124,
+  "where": "Księga Rodzaju, 65% księgi",
+  "terms": [
+   {
+    "term": "שולט",
+    "pl": "rządzi",
+    "skip": 7,
+    "area": 22
+   },
+   {
+    "term": "רשת",
+    "pl": "sieć",
+    "skip": 126,
+    "area": 30
+   }
+  ]
+ },
+ {
+  "id": "pineapple",
+  "title": "Ananas na pizzy to grzech",
+  "key": "אננס",
+  "key_pl": "ananas",
+  "n_key": 36991,
+  "expected_key": 35508.66620853849,
+  "skip": -253,
+  "width": 253,
+  "where": "Księga Rodzaju, 83% księgi",
+  "terms": [
+   {
+    "term": "פיצה",
+    "pl": "pizza",
+    "skip": -257,
+    "area": 126
+   },
+   {
+    "term": "חטא",
+    "pl": "grzech",
+    "skip": 759,
+    "area": 36
+   },
+   {
+    "term": "תועבה",
+    "pl": "obrzydliwość",
+    "skip": 1,
+    "area": 77
+   }
+  ]
+ },
+ {
+  "id": "sandals",
+  "title": "Skarpetki do sandałów",
+  "key": "סנדלים",
+  "key_pl": "sandały",
+  "n_key": 74,
+  "expected_key": 71.98953285568494,
+  "skip": -357,
+  "width": 357,
+  "where": "Księga Kapłańska, 31% księgi",
+  "terms": [
+   {
+    "term": "גרביים",
+    "pl": "skarpetki",
+    "skip": null,
+    "area": null
+   },
+   {
+    "term": "גרב",
+    "pl": "skarpetka",
+    "skip": -2499,
+    "area": 30
+   },
+   {
+    "term": "חטא",
+    "pl": "grzech",
+    "skip": 358,
+    "area": 54
+   }
+  ]
+ },
+ {
+  "id": "pierogi",
+  "title": "Pierogi są boskie",
+  "key": "פיירוגי",
+  "key_pl": "pierogi",
+  "n_key": 7,
+  "expected_key": 11.129068041861562,
+  "skip": -22416,
+  "width": 7472,
+  "where": "Księga Powtórzonego Prawa, 28% księgi",
+  "terms": [
+   {
+    "term": "אלהים",
+    "pl": "Bóg",
+    "skip": 1,
+    "area": 270
+   },
+   {
+    "term": "טעים",
+    "pl": "smaczne",
+    "skip": null,
+    "area": null
+   },
+   {
+    "term": "טוב",
+    "pl": "dobre",
+    "skip": 37358,
+    "area": 95
+   },
+   {
+    "term": "סבתא",
+    "pl": "babcia",
+    "skip": 29889,
+    "area": 216
+   }
+  ]
+ },
+ {
+  "id": "monday",
+  "title": "Poniedziałek jest zły",
+  "key": "יום שני",
+  "key_pl": "poniedziałek",
+  "n_key": 4028,
+  "expected_key": 3884.9543136465927,
+  "skip": -48,
+  "width": 48,
+  "where": "Księga Liczb, 64% księgi",
+  "terms": [
+   {
+    "term": "רע",
+    "pl": "zły",
+    "skip": 96,
+    "area": 12
+   },
+   {
+    "term": "שנאה",
+    "pl": "nienawiść",
+    "skip": -1,
+    "area": 30
+   },
+   {
+    "term": "קפה",
+    "pl": "kawa",
+    "skip": 384,
+    "area": 34
+   }
+  ]
+ }
+]

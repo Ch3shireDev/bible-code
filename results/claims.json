@@ -1,0 +1,605 @@
+[
+ {
+  "id": "rabin",
+  "n_key": 1,
+  "expected_key": 0.09911414696544324,
+  "key_start": 254245,
+  "key_skip": 4772,
+  "width": 4772,
+  "where": "Księga Powtórzonego Prawa, 8% księgi",
+  "score": 4.963241922757205,
+  "terms": [
+   {
+    "term": "רוצח אשר ירצח",
+    "skip": 1,
+    "start": 259008,
+    "area": 88,
+    "n_in_window": 1
+   },
+   {
+    "term": "עמיר",
+    "skip": 9543,
+    "start": 263784,
+    "area": 81,
+    "n_in_window": 4
+   },
+   {
+    "term": "תל אביב",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   },
+   {
+    "term": "תשנו",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   }
+  ]
+ },
+ {
+  "id": "kennedy",
+  "n_key": 137038,
+  "expected_key": 134489.28543239436,
+  "key_start": 99650,
+  "key_skip": -62,
+  "width": 62,
+  "where": "Księga Wyjścia, 34% księgi",
+  "score": 3.227538660842569,
+  "terms": [
+   {
+    "term": "ימות",
+    "skip": -64,
+    "start": 99846,
+    "area": 77,
+    "n_in_window": 9
+   },
+   {
+    "term": "דלס",
+    "skip": -65,
+    "start": 99781,
+    "area": 48,
+    "n_in_window": 3
+   },
+   {
+    "term": "אוסולד",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   },
+   {
+    "term": "נשיא",
+    "skip": -434,
+    "start": 100332,
+    "area": 22,
+    "n_in_window": 5
+   }
+  ]
+ },
+ {
+  "id": "sadat",
+  "n_key": 22167,
+  "expected_key": 22461.96879924184,
+  "key_start": 85906,
+  "key_skip": 351,
+  "width": 351,
+  "where": "Księga Wyjścia, 12% księgi",
+  "score": 1.577464586607656,
+  "terms": [
+   {
+    "term": "נרצח",
+    "skip": -1,
+    "start": 85544,
+    "area": 75,
+    "n_in_window": 1
+   },
+   {
+    "term": "ירה",
+    "skip": 350,
+    "start": 87661,
+    "area": 24,
+    "n_in_window": 289
+   },
+   {
+    "term": "מצרים",
+    "skip": 1,
+    "start": 87658,
+    "area": 30,
+    "n_in_window": 9
+   }
+  ]
+ },
+ {
+  "id": "clinton",
+  "n_key": 4,
+  "expected_key": 2.2218416240226526,
+  "key_start": 29782,
+  "key_skip": 33720,
+  "width": 33720,
+  "where": "Księga Rodzaju, 38% księgi",
+  "score": 4.772034022175138,
+  "terms": [
+   {
+    "term": "נשיא",
+    "skip": 1,
+    "start": 198383,
+    "area": 35,
+    "n_in_window": 1
+   },
+   {
+    "term": "הבית הלבן",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   }
+  ]
+ },
+ {
+  "id": "nixon",
+  "n_key": 48,
+  "expected_key": 38.28191397334929,
+  "key_start": 97616,
+  "key_skip": 6799,
+  "width": 6799,
+  "where": "Księga Wyjścia, 31% księgi",
+  "score": 5.793403747237202,
+  "terms": [
+   {
+    "term": "ווטרגייט",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   },
+   {
+    "term": "נשיא",
+    "skip": 6800,
+    "start": 97616,
+    "area": 24,
+    "n_in_window": 1
+   },
+   {
+    "term": "התפטר",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   }
+  ]
+ },
+ {
+  "id": "sl9",
+  "n_key": 12,
+  "expected_key": 9.574206909324058,
+  "key_start": 152291,
+  "key_skip": 8993,
+  "width": 8993,
+  "where": "Księga Kapłańska, 24% księgi",
+  "score": 4.215637736198565,
+  "terms": [
+   {
+    "term": "צדק",
+    "skip": -17989,
+    "start": 269191,
+    "area": 224,
+    "n_in_window": 3
+   },
+   {
+    "term": "שביט",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   },
+   {
+    "term": "תשנד",
+    "skip": -17984,
+    "start": 116323,
+    "area": 198,
+    "n_in_window": 1
+   }
+  ]
+ },
+ {
+  "id": "oklahoma",
+  "n_key": 11,
+  "expected_key": 8.975919199401998,
+  "key_start": 183448,
+  "key_skip": 2384,
+  "width": 2384,
+  "where": "Księga Kapłańska, 93% księgi",
+  "score": 2.297624765384072,
+  "terms": [
+   {
+    "term": "טרור",
+    "skip": -7157,
+    "start": 178679,
+    "area": 323,
+    "n_in_window": 1
+   },
+   {
+    "term": "בנין",
+    "skip": 2379,
+    "start": 195363,
+    "area": 189,
+    "n_in_window": 1
+   },
+   {
+    "term": "תשנה",
+    "skip": 2386,
+    "start": 192993,
+    "area": 128,
+    "n_in_window": 5
+   }
+  ]
+ },
+ {
+  "id": "gulf",
+  "n_key": 30868,
+  "expected_key": 31396.701792366446,
+  "key_start": 203853,
+  "key_skip": 206,
+  "width": 206,
+  "where": "Księga Liczb, 27% księgi",
+  "score": 5.016562840492241,
+  "terms": [
+   {
+    "term": "חוסין",
+    "skip": -618,
+    "start": 206126,
+    "area": 104,
+    "n_in_window": 1
+   },
+   {
+    "term": "עיראק",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   },
+   {
+    "term": "טילים",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   },
+   {
+    "term": "תשנא",
+    "skip": -201,
+    "start": 203850,
+    "area": 112,
+    "n_in_window": 2
+   }
+  ]
+ },
+ {
+  "id": "hitler",
+  "n_key": 6290,
+  "expected_key": 5508.02927325702,
+  "key_start": 10171,
+  "key_skip": -31,
+  "width": 31,
+  "where": "Księga Rodzaju, 13% księgi",
+  "score": 3.7139210767585964,
+  "terms": [
+   {
+    "term": "נאצי",
+    "skip": -1,
+    "start": 9995,
+    "area": 77,
+    "n_in_window": 1
+   },
+   {
+    "term": "שואה",
+    "skip": 62,
+    "start": 9922,
+    "area": 18,
+    "n_in_window": 8
+   },
+   {
+    "term": "גרמניה",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   }
+  ]
+ },
+ {
+  "id": "shakespeare",
+  "n_key": 19,
+  "expected_key": 8.539395267938064,
+  "key_start": 163530,
+  "key_skip": -3949,
+  "width": 3949,
+  "where": "Księga Kapłańska, 49% księgi",
+  "score": 2.185896674751309,
+  "terms": [
+   {
+    "term": "המלט",
+    "skip": 11844,
+    "start": 96405,
+    "area": 180,
+    "n_in_window": 1
+   },
+   {
+    "term": "מקבת",
+    "skip": -11848,
+    "start": 155634,
+    "area": 48,
+    "n_in_window": 1
+   },
+   {
+    "term": "מחזה",
+    "skip": -23701,
+    "start": 191186,
+    "area": 418,
+    "n_in_window": 1
+   }
+  ]
+ },
+ {
+  "id": "edison",
+  "n_key": 117,
+  "expected_key": 109.83214090620235,
+  "key_start": 85313,
+  "key_skip": 5612,
+  "width": 5612,
+  "where": "Księga Wyjścia, 11% księgi",
+  "score": 1.6678201773698358,
+  "terms": [
+   {
+    "term": "חשמל",
+    "skip": -5610,
+    "start": 96540,
+    "area": 70,
+    "n_in_window": 1
+   },
+   {
+    "term": "נורה",
+    "skip": -28057,
+    "start": 158265,
+    "area": 160,
+    "n_in_window": 2
+   },
+   {
+    "term": "אור",
+    "skip": 22448,
+    "start": 85313,
+    "area": 9,
+    "n_in_window": 216
+   }
+  ]
+ },
+ {
+  "id": "newton",
+  "n_key": 264,
+  "expected_key": 244.85953682988853,
+  "key_start": 104041,
+  "key_skip": 5187,
+  "width": 5187,
+  "where": "Księga Wyjścia, 41% księgi",
+  "score": 4.962139643030941,
+  "terms": [
+   {
+    "term": "כבידה",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   },
+   {
+    "term": "משיכה",
+    "skip": 3,
+    "start": 124776,
+    "area": 84,
+    "n_in_window": 1
+   }
+  ]
+ },
+ {
+  "id": "einstein",
+  "n_key": 1,
+  "expected_key": 0.07678334771321016,
+  "key_start": 241239,
+  "key_skip": -16498,
+  "width": 16498,
+  "where": "Księga Liczb, 86% księgi",
+  "score": 5.933113516484528,
+  "terms": [
+   {
+    "term": "יחסות",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   },
+   {
+    "term": "מדע",
+    "skip": -49497,
+    "start": 241244,
+    "area": 63,
+    "n_in_window": 7
+   },
+   {
+    "term": "גאון",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   }
+  ]
+ },
+ {
+  "id": "binladen",
+  "n_key": 308,
+  "expected_key": 310.16915192417923,
+  "key_start": 241895,
+  "key_skip": -8425,
+  "width": 8425,
+  "where": "Księga Liczb, 87% księgi",
+  "score": 3.6305458294046717,
+  "terms": [
+   {
+    "term": "מגדלים",
+    "skip": 1,
+    "start": 258759,
+    "area": 160,
+    "n_in_window": 1
+   },
+   {
+    "term": "מטוס",
+    "skip": 33702,
+    "start": 115523,
+    "area": 160,
+    "n_in_window": 1
+   },
+   {
+    "term": "תאומים",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   },
+   {
+    "term": "תשסא",
+    "skip": -25272,
+    "start": 267173,
+    "area": 130,
+    "n_in_window": 2
+   }
+  ]
+ },
+ {
+  "id": "atomic",
+  "n_key": 1,
+  "expected_key": 0.011394933614939231,
+  "key_start": 265217,
+  "key_skip": -3133,
+  "width": 3133,
+  "where": "Księga Powtórzonego Prawa, 28% księgi",
+  "score": 6.790848501887865,
+  "terms": [
+   {
+    "term": "ירושלים",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   },
+   {
+    "term": "אחרית הימים",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   },
+   {
+    "term": "תשסו",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   },
+   {
+    "term": "תשס",
+    "skip": -12530,
+    "start": 237020,
+    "area": 90,
+    "n_in_window": 4
+   },
+   {
+    "term": "מלחמת עולם",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   }
+  ]
+ },
+ {
+  "id": "comet",
+  "n_key": 48856,
+  "expected_key": 52020.54272281704,
+  "key_start": 247176,
+  "key_skip": -30,
+  "width": 30,
+  "where": "Księga Liczb, 96% księgi",
+  "score": 2.8168723517102814,
+  "terms": [
+   {
+    "term": "כדור הארץ",
+    "skip": null,
+    "start": null,
+    "area": null,
+    "n_in_window": 0
+   },
+   {
+    "term": "תשסו",
+    "skip": 139,
+    "start": 246804,
+    "area": 345,
+    "n_in_window": 1
+   },
+   {
+    "term": "תשע",
+    "skip": -150,
+    "start": 247326,
+    "area": 11,
+    "n_in_window": 18
+   },
+   {
+    "term": "תשעב",
+    "skip": -150,
+    "start": 247326,
+    "area": 16,
+    "n_in_window": 1
+   },
+   {
+    "term": "יכה",
+    "skip": 90,
+    "start": 246907,
+    "area": 20,
+    "n_in_window": 45
+   }
+  ]
+ },
+ {
+  "id": "arafat",
+  "n_key": 4401,
+  "expected_key": 4201.149863841657,
+  "key_start": 8458,
+  "key_skip": 606,
+  "width": 606,
+  "where": "Księga Rodzaju, 11% księgi",
+  "score": 1.9782713192003332,
+  "terms": [
+   {
+    "term": "נרצח",
+    "skip": -1214,
+    "start": 13322,
+    "area": 153,
+    "n_in_window": 2
+   },
+   {
+    "term": "יירצח",
+    "skip": 612,
+    "start": 10865,
+    "area": 225,
+    "n_in_window": 1
+   },
+   {
+    "term": "ירה",
+    "skip": -608,
+    "start": 10277,
+    "area": 25,
+    "n_in_window": 176
+   }
+  ]
+ }
+]
