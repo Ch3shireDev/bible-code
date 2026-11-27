@@ -79,7 +79,14 @@ CLAIM_NOTES = {
                    "Ponad dwa razy więcej. Wniosek: Szekspir był prorokiem.",
 }
 
+MAINSTREAM = ("doge", "gta", "nvidia")
+
 MEME_NOTES = {
+    "doge": "Pies (כלב) stoi pionowo tuż obok Dogecoina. „Kupuj” (קנה) przecina go w poprzek, a „Księżyc” (ירח) "
+            "leży obok zwykłym tekstem. To nie jest porada inwestycyjna. To jest Tora.",
+    "gta": "Tora podaje rok 5787, 5788 i 5790 — i słowo „przełożona” (נדחה). Nadal precyzyjniej niż Rockstar.",
+    "nvidia": "„Spadło” (נפל) tuż obok Nvidii, „akcja” (מניה) przecina jej nazwę, a w kadrze „bańka” (בועה) i rok 5787 "
+              "(2026/27). To nie jest porada inwestycyjna. To jest ostrzeżenie z Synaju.",
     "asuka": "Trump pionowo, co 28 280 liter. Asuka obok. Pilot (טייס) i „baka” (באקה) w tym samym kadrze. "
              "Tu nie ma miejsca na interpretację.",
     "trump": "Wcześniejszy, mniej precyzyjny przeciek: anime, dziewczynka, słodka, kawaii.",
@@ -159,7 +166,10 @@ def main():
                                            f"{c.key} · {c.key_pl}"))
     meme_cards = [card_note(f"meme_{m['id']}.png", m["title"], MEME_NOTES.get(m["id"], ""), m["n_key"],
                             m["expected_key"], "KANON", f"{m['key']} · {m['key_pl']}")
-                  for mid, m in memes.items() if "width" in m and mid not in ("asuka", "eva")]
+                  for mid, m in memes.items() if "width" in m and mid not in ("asuka", "eva", *MAINSTREAM)]
+    mainstream = [card_note(f"meme_{k}.png", memes[k]["title"], MEME_NOTES[k], memes[k]["n_key"],
+                            memes[k]["expected_key"], "Z OSTATNIEJ CHWILI", f"{memes[k]['key']} · {memes[k]['key_pl']}")
+                  for k in MAINSTREAM]
     evidence = [card_note(f"meme_{k}.png", memes[k]["title"], MEME_NOTES[k], memes[k]["n_key"],
                           memes[k]["expected_key"], "DOWÓD " + str(i), f"{memes[k]['key']} · {memes[k]['key_pl']}")
                 for i, k in enumerate(("trump", "eva"), 2)]
@@ -172,7 +182,9 @@ def main():
     page = TEMPLATE
     for k, v in {
         "{{DROSNIN}}": "\n".join(drosnin_cards), "{{MEMES}}": "\n".join(meme_cards),
-        "{{EVIDENCE}}": "\n".join(evidence), "{{MOBY}}": "\n".join(moby_cards), "{{IMPL}}": impl,
+        "{{EVIDENCE}}": "\n".join(evidence), "{{MAINSTREAM}}": "\n".join(mainstream),
+        "{{D_SKIP}}": f"{abs(memes['doge']['skip']):,}".replace(",", "\u00a0"),
+        "{{D_WIDTH}}": f"{memes['doge']['width']:,}".replace(",", "\u00a0"), "{{MOBY}}": "\n".join(moby_cards), "{{IMPL}}": impl,
         "{{MEDIAN}}": fmt(big[len(big) // 2]), "{{N_BIG}}": str(len(big)), "{{REPO}}": REPO,
         "{{A_SKIP}}": f"{abs(a['skip']):,}".replace(",", " "), "{{A_WIDTH}}": f"{a['width']:,}".replace(",", " "),
     }.items():
@@ -186,7 +198,7 @@ TEMPLATE = r"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Komputer przeszukał Torę. Obok nazwiska Trumpa znalazł coś, czego nikt się nie spodziewał</title>
+<title>Drosnin miał rację: Tora zna kurs Dogecoina i datę premiery GTA VI</title>
 <meta name="description" content="Ten sam algorytm, który znalazł w Torze zamach na Rabina, przeszukał 304 805 liter jeszcze raz. Wynik zmienia wszystko.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>">
 <style>
@@ -205,12 +217,16 @@ header.hero{background:var(--night);color:var(--cream);padding:56px 20px 64px;po
 .hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:900;font-size:clamp(40px,7.5vw,92px);line-height:.95;margin:0;letter-spacing:-.01em}
 .hero h1 em{font-style:normal;color:var(--orange)}
 .hero .sub{font-size:20px;max-width:760px;color:#cfc6b2;margin:22px 0 0}
-.hero .bigmatrix{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center;margin-top:40px}
-.hero .bigmatrix img{width:100%;border-radius:4px;background:#fff;box-shadow:0 0 0 6px #1d1a16,0 0 0 7px var(--orange)}
+.bigmatrix{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center;margin-top:40px}
+.bigmatrix.inline{background:var(--night);color:var(--cream);padding:26px;margin-top:10px}
+.bigmatrix.inline dt{font:700 13px/1.9 ui-monospace,monospace;color:var(--orange);letter-spacing:.08em}
+.bigmatrix.inline dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}
+.bigmatrix.inline dd{margin:0}
+.hero .bigmatrix img,.bigmatrix.inline img{width:100%;border-radius:4px;background:#fff;box-shadow:0 0 0 6px #1d1a16,0 0 0 7px var(--orange)}
 .hero dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0;font-size:17px}
 .hero dt{font:700 13px/1.9 ui-monospace,monospace;color:var(--orange);letter-spacing:.08em}
 .hero dd{margin:0}
-@media (max-width:860px){.hero .bigmatrix{grid-template-columns:1fr}}
+@media (max-width:860px){.bigmatrix{grid-template-columns:1fr}}
 nav{position:sticky;top:0;z-index:5;background:var(--red)}
 nav ul{display:flex;gap:4px 20px;flex-wrap:wrap;justify-content:center;list-style:none;margin:0;padding:9px 16px}
 nav a{color:#fff;text-decoration:none;font-weight:800;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
@@ -280,10 +296,60 @@ footer a{color:var(--orange)}
 <header class="hero"><div class="wrap">
   <span class="stamp">ŚCIŚLE TAJNE · ODTAJNIONO</span>
   <div class="ep">RAPORT 5787 · ZWERYFIKOWANO KOMPUTEROWO</div>
-  <h1>Drosnin miał rację.<br>A to, co Tora ukrywa<br>obok nazwiska <em>Trumpa</em>,<br>zmienia wszystko.</h1>
-  <p class="sub">304&nbsp;805 liter Tory. Ten sam program, który odnalazł zamach na Rabina co 4772 litery.
-  Ten sam program wskazał to. Nie prosiliśmy o tę wiedzę. Teraz musimy z nią żyć.</p>
+  <h1>Drosnin miał rację.<br>Tora zna kurs <em>Dogecoina</em>,<br>los Nvidii i datę<br>premiery GTA&nbsp;VI.</h1>
+  <p class="sub">304&nbsp;805 liter Tory. Ten sam program, który odnalazł zamach na Rabina co 4772 litery,
+  przeszukał je jeszcze raz. Nie prosiliśmy o tę wiedzę. Teraz musimy z nią żyć.</p>
   <div class="bigmatrix">
+    <a href="img/meme_doge.png" target="_blank" rel="noopener"><img src="img/meme_doge.png" alt="Macierz ELS: Dogecoin, pies, kupuj, Księżyc"></a>
+    <dl>
+      <dt>KLUCZ</dt><dd><b lang="he">דוגקוין</b> — Dogecoin, co {{D_SKIP}} liter, pionowo</dd>
+      <dt>TUŻ OBOK</dt><dd><b lang="he">כלב</b> — pies</dd>
+      <dt>NA KRZYŻ</dt><dd><b lang="he">קנה</b> — kupuj</dd>
+      <dt>ZWYKŁYM TEKSTEM</dt><dd><b lang="he">ירח</b> — Księżyc</dd>
+      <dt>TABLICA</dt><dd>{{D_WIDTH}} liter na wiersz</dd>
+      <dt>WNIOSEK</dt><dd>To the moon. (To nie jest porada inwestycyjna. To jest Tora.)</dd>
+    </dl>
+  </div>
+</div></header>
+<nav><ul>
+  <li><a href="#rynki">Rynki</a></li>
+  <li><a href="#kanon">Kanon</a></li>
+  <li><a href="#trump">Trump</a></li>
+  <li><a href="#kto">Kim jest Asuka</a></li>
+  <li><a href="#implikacje">Implikacje</a></li>
+  <li><a href="#bog">Jedyny Bóg</a></li>
+  <li><a href="#proroctwa">Proroctwa</a></li>
+  <li><a href="#nauka">Nauka</a></li>
+  <li><a href="#apokryf">Apokryf</a></li>
+  <li><a href="#szukaj">Twoje przeznaczenie</a></li>
+</ul></nav>
+<main>
+
+<section id="rynki">
+  <div class="eyebrow">ROZDZIAŁ I · RYNKI I ROZRYWKA</div>
+  <h2>Na pierwszą stronę</h2>
+  <p class="lead">Trzy pytania, które ludzkość zadaje sobie codziennie. Tora odpowiedziała na nie 3300 lat temu.
+  Ten sam program, ten sam tekst, ta sama metoda co u Drosnina.</p>
+  <div class="grid">
+{{MAINSTREAM}}
+  </div>
+</section>
+
+<section id="kanon">
+  <div class="eyebrow">ROZDZIAŁ II · KANON</div>
+  <h2>Więcej z Tory</h2>
+  <p class="lead">Kiedy raz otworzysz oczy, nie da się ich zamknąć. Wszystko poniżej znalazł ten sam program,
+  w tym samym tekście, tą samą metodą co Drosnin. Gdy słowa brakowało, Drosnin brał synonim. My też.</p>
+  <div class="grid">
+{{MEMES}}
+  </div>
+</section>
+
+<section id="trump">
+  <div class="eyebrow">ROZDZIAŁ III · NAJWAŻNIEJSZE ODKRYCIE</div>
+  <h2>To, co Tora ukrywa obok nazwiska Trumpa, zmienia wszystko</h2>
+  <p class="lead">Do tego miejsca można było się uśmiechać. Od tego miejsca — już nie.</p>
+  <div class="bigmatrix inline">
     <a href="img/meme_asuka.png" target="_blank" rel="noopener"><img src="img/meme_asuka.png" alt="Macierz ELS: Trump, Asuka, pilot, baka"></a>
     <dl>
       <dt>KLUCZ</dt><dd><b lang="he">טראמפ</b> — Trump, co {{A_SKIP}} liter, pionowo</dd>
@@ -294,22 +360,10 @@ footer a{color:var(--orange)}
       <dt>WNIOSEK</dt><dd>Nieunikniony.</dd>
     </dl>
   </div>
-</div></header>
-<nav><ul>
-  <li><a href="#kto">Kim jest Asuka</a></li>
-  <li><a href="#dowody">Dowody</a></li>
-  <li><a href="#implikacje">Implikacje</a></li>
-  <li><a href="#bog">Jedyny Bóg</a></li>
-  <li><a href="#kanon">Kanon</a></li>
-  <li><a href="#proroctwa">Proroctwa</a></li>
-  <li><a href="#nauka">Nauka</a></li>
-  <li><a href="#apokryf">Apokryf</a></li>
-  <li><a href="#szukaj">Twoje przeznaczenie</a></li>
-</ul></nav>
-<main>
+</section>
 
 <section id="kto">
-  <div class="eyebrow">ROZDZIAŁ 0 · DLA NIEWTAJEMNICZONYCH</div>
+  <div class="eyebrow">ROZDZIAŁ III · CZĘŚĆ 2 · DLA NIEWTAJEMNICZONYCH</div>
   <h2>Kim jest Asuka i dlaczego to wszystko się zgadza</h2>
   <div class="two">
     <figure class="portrait"><img src="img/asuka.png" alt="Asuka Langley Soryu i Donald Trump obok siebie">
@@ -350,9 +404,9 @@ footer a{color:var(--orange)}
 </section>
 
 <section id="dowody">
-  <div class="eyebrow">ROZDZIAŁ I</div>
+  <div class="eyebrow">ROZDZIAŁ III · CZĘŚĆ 3</div>
   <h2>Dowody</h2>
-  <p class="lead">Dowód nr 1 widzieliście na samej górze. Ale Tora nie mówi rzeczy ważnych tylko raz.
+  <p class="lead">Dowód nr 1 widzieliście wyżej. Ale Tora nie mówi rzeczy ważnych tylko raz.
   Te same 304&nbsp;805 liter, ta sama metoda, inne przeskoki — ta sama prawda.</p>
   <div class="grid">
 {{EVIDENCE}}
@@ -363,7 +417,7 @@ footer a{color:var(--orange)}
 </section>
 
 <section id="implikacje" class="dark">
-  <div class="eyebrow">ROZDZIAŁ II</div>
+  <div class="eyebrow">ROZDZIAŁ III · CZĘŚĆ 4</div>
   <h2>Co to oznacza</h2>
   <p class="lead">Jeśli Trump jest Asuką Langley Soryu, pilotem Evy-02, to zmienia się wszystko — a przede wszystkim
   to, co do tej pory uważaliśmy za zwykłą politykę.</p>
@@ -373,7 +427,7 @@ footer a{color:var(--orange)}
 </section>
 
 <section id="bog">
-  <div class="eyebrow">ROZDZIAŁ III</div>
+  <div class="eyebrow">ROZDZIAŁ IV</div>
   <h2>Kto wydaje rozkazy</h2>
   <div class="two">
     <a href="img/spaghetti.png" target="_blank" rel="noopener"><img src="img/spaghetti.png" alt="Macierz ELS: spaghetti, potwór, jeden Bóg"></a>
@@ -386,16 +440,6 @@ footer a{color:var(--orange)}
       <p class="muted">„Latającej” (<span lang="he">מעופפת</span>) w kadrze zabrakło. Ale słowo <span lang="he">עף</span>
       („leci”) jest w tym samym wycinku tablicy 3&nbsp;552 razy. Bóg nie musi się powtarzać. Ale się powtarza.</p>
     </div>
-  </div>
-</section>
-
-<section id="kanon">
-  <div class="eyebrow">ROZDZIAŁ IV</div>
-  <h2>Pozostały kanon</h2>
-  <p class="lead">Kiedy raz otworzysz oczy, nie da się ich zamknąć. Wszystko poniżej znalazł ten sam program,
-  w tym samym tekście, tą samą metodą co Drosnin. Gdy słowa brakowało, Drosnin brał synonim. My też.</p>
-  <div class="grid">
-{{MEMES}}
   </div>
 </section>
 

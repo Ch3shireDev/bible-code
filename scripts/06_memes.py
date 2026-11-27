@@ -31,6 +31,17 @@ class Meme:
 
 
 MEMES = [
+    Meme("doge", "Kupujcie Dogecoina", "דוגקוין", "Dogecoin",
+         {"קנה": "kupuj", "ירח": "Księżyc", "כלב": "pies", "עשיר": "bogaty"},
+         required=("קנה",), max_hits=10, max_n=20),
+    Meme("gta", "Data premiery GTA VI", "גיטיאיי", "GTA",
+         {"שישה": "sześć", "נדחה": "przełożona", "תשפז": "rok 5787 (2026/27)", "תשפח": "rok 5788 (2027/28)",
+          "תשפט": "rok 5789 (2028/29)", "תשצ": "rok 5790 (2029/30)"},
+         max_hits=10, max_n=3),
+    Meme("nvidia", "Krach akcji Nvidii", "אנבידיה", "Nvidia",
+         {"קריסה": "krach", "קרס": "runęło", "נפל": "spadło", "מניה": "akcja", "בועה": "bańka",
+          "תשפז": "rok 5787 (2026/27)"},
+         max_hits=100, max_n=3),
     Meme("asuka", "Trump jest Asuką Langley Soryu", "טראמפ", "Trump",
          {"אסוקה": "Asuka", "לנגלי": "Langley", "טייס": "pilot", "באקה": "baka"},
          required=("אסוקה",), max_hits=1000, max_n=10),

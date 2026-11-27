@@ -1,5 +1,140 @@
 [
  {
+  "id": "doge",
+  "title": "Kupujcie Dogecoina",
+  "key": "דוגקוין",
+  "key_pl": "Dogecoin",
+  "n_key": 2,
+  "expected_key": 1.8290706079068235,
+  "skip": 20650,
+  "width": 10325,
+  "where": "Księga Rodzaju, 40% księgi",
+  "terms": [
+   {
+    "term": "קנה",
+    "pl": "kupuj",
+    "skip": -5,
+    "area": 143
+   },
+   {
+    "term": "ירח",
+    "pl": "Księżyc",
+    "skip": 1,
+    "area": 65
+   },
+   {
+    "term": "כלב",
+    "pl": "pies",
+    "skip": -30975,
+    "area": 39
+   },
+   {
+    "term": "עשיר",
+    "pl": "bogaty",
+    "skip": 20644,
+    "area": 380
+   }
+  ]
+ },
+ {
+  "id": "gta",
+  "title": "Data premiery GTA VI",
+  "key": "גיטיאיי",
+  "key_pl": "GTA",
+  "n_key": 6,
+  "expected_key": 6.4459732923071895,
+  "skip": -26151,
+  "width": 8717,
+  "where": "Księga Kapłańska, 84% księgi",
+  "terms": [
+   {
+    "term": "שישה",
+    "pl": "sześć",
+    "skip": -43585,
+    "area": 42
+   },
+   {
+    "term": "נדחה",
+    "pl": "przełożona",
+    "skip": 78454,
+    "area": 448
+   },
+   {
+    "term": "תשפז",
+    "pl": "rok 5787 (2026/27)",
+    "skip": -5,
+    "area": 416
+   },
+   {
+    "term": "תשפח",
+    "pl": "rok 5788 (2027/28)",
+    "skip": -8708,
+    "area": 560
+   },
+   {
+    "term": "תשפט",
+    "pl": "rok 5789 (2028/29)",
+    "skip": null,
+    "area": null
+   },
+   {
+    "term": "תשצ",
+    "pl": "rok 5790 (2029/30)",
+    "skip": -69735,
+    "area": 105
+   }
+  ]
+ },
+ {
+  "id": "nvidia",
+  "title": "Krach akcji Nvidii",
+  "key": "אנבידיה",
+  "key_pl": "Nvidia",
+  "n_key": 62,
+  "expected_key": 77.62625624038724,
+  "skip": -7408,
+  "width": 3704,
+  "where": "Księga Liczb, 58% księgi",
+  "terms": [
+   {
+    "term": "קריסה",
+    "pl": "krach",
+    "skip": null,
+    "area": null
+   },
+   {
+    "term": "קרס",
+    "pl": "runęło",
+    "skip": 18525,
+    "area": 210
+   },
+   {
+    "term": "נפל",
+    "pl": "spadło",
+    "skip": 3704,
+    "area": 52
+   },
+   {
+    "term": "מניה",
+    "pl": "akcja",
+    "skip": -29632,
+    "area": 25
+   },
+   {
+    "term": "בועה",
+    "pl": "bańka",
+    "skip": -7408,
+    "area": 187
+   },
+   {
+    "term": "תשפז",
+    "pl": "rok 5787 (2026/27)",
+    "skip": -3709,
+    "area": 272
+   }
+  ]
+ },
+ {
   "id": "asuka",
   "title": "Trump jest Asuką Langley Soryu",
   "key": "טראמפ",
