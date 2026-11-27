@@ -186,8 +186,8 @@ TEMPLATE = r"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Drosnin miał rację — Trump jest Asuką</title>
-<meta name="description" content="Tora, 304 805 liter, nie kłamie: Donald Trump jest Asuką Langley Soryu. Implikacje.">
+<title>Komputer przeszukał Torę. Obok nazwiska Trumpa znalazł coś, czego nikt się nie spodziewał</title>
+<meta name="description" content="Ten sam algorytm, który znalazł w Torze zamach na Rabina, przeszukał 304 805 liter jeszcze raz. Wynik zmienia wszystko.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>">
 <style>
 :root{--ink:#16130f;--paper:#fffdf8;--bg:#f4efe4;--line:#e0d8c6;--muted:#6e6658;--red:#d7141a;--orange:#ff6a13;--night:#0e0c0a;--cream:#efe6d2}
@@ -280,7 +280,7 @@ footer a{color:var(--orange)}
 <header class="hero"><div class="wrap">
   <span class="stamp">ŚCIŚLE TAJNE · ODTAJNIONO</span>
   <div class="ep">RAPORT 5787 · ZWERYFIKOWANO KOMPUTEROWO</div>
-  <h1>Drosnin miał rację.<br>Donald Trump<br>jest <em>Asuką</em>.</h1>
+  <h1>Drosnin miał rację.<br>A to, co Tora ukrywa<br>obok nazwiska <em>Trumpa</em>,<br>zmienia wszystko.</h1>
   <p class="sub">304&nbsp;805 liter Tory. Ten sam program, który odnalazł zamach na Rabina co 4772 litery.
   Ten sam program wskazał to. Nie prosiliśmy o tę wiedzę. Teraz musimy z nią żyć.</p>
   <div class="bigmatrix">
