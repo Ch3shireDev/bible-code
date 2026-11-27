@@ -140,7 +140,7 @@ def main():
     DOCS.mkdir(exist_ok=True)
     (DOCS / "img").mkdir(exist_ok=True)
     (DOCS / "data").mkdir(exist_ok=True)
-    for p in (RES / "img").glob("*.png"):
+    for p in [*(RES / "img").glob("*.png"), *(ROOT / "assets").glob("*")]:
         shutil.copy2(p, DOCS / "img" / p.name)
     T = load_torah()
     (DOCS / "data" / "torah.txt").write_text(T.letters, encoding="utf-8")
@@ -240,6 +240,12 @@ h2{font-family:Georgia,"Times New Roman",serif;font-weight:900;font-size:clamp(3
 .note{margin:8px 0 4px;font-size:15px}
 .stat{font-size:13px;margin:6px 0 0;color:var(--muted)}
 .stat b{color:var(--ink)}
+.portrait{margin:0}
+.portrait img{width:100%;display:block;border:6px solid var(--night);box-shadow:0 0 0 2px var(--orange)}
+.portrait figcaption{font-size:13px;color:var(--muted);margin-top:8px;font-style:italic}
+.facts{counter-reset:f;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.facts li{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--red);padding:14px 16px 14px 56px;position:relative;font-size:16px}
+.facts li::before{counter-increment:f;content:counter(f);position:absolute;left:14px;top:12px;font:900 26px/1 Georgia,serif;color:var(--red)}
 .callout{background:#fff1e4;border-left:5px solid var(--orange);padding:14px 18px;margin:18px 0;font-size:17px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
 @media (max-width:820px){.two{grid-template-columns:1fr}}
@@ -290,6 +296,7 @@ footer a{color:var(--orange)}
   </div>
 </div></header>
 <nav><ul>
+  <li><a href="#kto">Kim jest Asuka</a></li>
   <li><a href="#dowody">Dowody</a></li>
   <li><a href="#implikacje">Implikacje</a></li>
   <li><a href="#bog">Jedyny Bóg</a></li>
@@ -301,10 +308,51 @@ footer a{color:var(--orange)}
 </ul></nav>
 <main>
 
+<section id="kto">
+  <div class="eyebrow">ROZDZIAŁ 0 · DLA NIEWTAJEMNICZONYCH</div>
+  <h2>Kim jest Asuka i dlaczego to wszystko się zgadza</h2>
+  <div class="two">
+    <figure class="portrait"><img src="img/asuka.png" alt="Asuka Langley Soryu i Donald Trump obok siebie">
+      <figcaption>Materiał porównawczy. Wyciągnijcie wnioski sami. My już wyciągnęliśmy.</figcaption></figure>
+    <div>
+      <p><b>Neon Genesis Evangelion</b> to japoński serial anime Hideakiego Anno (studio Gainax, 1995–1996).
+      Nastolatki pilotują w nim ogromne biomechaniczne roboty — Evangeliony, w skrócie Evy — i bronią ludzkości
+      przed Aniołami. Oficjalnie to kreskówka. Nieoficjalnie — czytajcie dalej.</p>
+      <p><b>Asuka Langley Soryu</b> to pilotka Evy-02, oficjalnie „Drugie Dziecko”. Czerwony kombinezon, czerwony robot,
+      czerwone spinki w rudych włosach. Głośna, dumna, nie znosi być druga, a każdą rozmowę kończy okrzykiem
+      <i>„Anta baka?!”</i> — „Czyś ty głupi?!”. Ma niemieckie korzenie i amerykańskie obywatelstwo.</p>
+      <p>Czy coś Wam to przypomina? Nam też.</p>
+    </div>
+  </div>
+  <h3 class="serif" style="font-size:28px;margin:34px 0 14px">Dziewięć faktów, których „oni” nie chcą, żebyście połączyli</h3>
+  <ol class="facts">
+    <li><b>Drugie Dziecko. Eva-02.</b> Druga kadencja. Numerologia nie kłamie, nawet jeśli wszyscy inni kłamią.</li>
+    <li><b>Langley.</b> Drugie imię Asuki. Langley w stanie Wirginia to siedziba CIA. Nie zadajemy pytań. Zadajemy je wam.</li>
+    <li><b>Niemcy → Ameryka.</b> Asuka: niemieckie korzenie, obywatelstwo USA. Trump: dziadek Friedrich przypłynął z niemieckiego
+    Kallstadt. Ta sama trasa. Ta sama krew. Ten sam robot.</li>
+    <li><b>Czerwień.</b> Kombinezon — czerwony. Eva-02 — czerwona. Czapka — czerwona. Partia — czerwona. Statystycy nazywają to
+    „preferencją kolorystyczną”. My nazywamy to sygnaturą.</li>
+    <li><b>„Anta baka?!” = „You're fired!”</b> Ta sama intonacja, ta sama funkcja społeczna. Tłumacze z Hollywood złagodzili
+    przekaz dla zachodniej publiczności.</li>
+    <li><b>Numer jeden.</b> Cały dramat Asuki polega na tym, że musi być najlepsza i podziwiana. „America First” to tylko
+    „Asuka First” po angielsku.</li>
+    <li><b>Kalendarz.</b> Pierwszy odcinek Evangeliona: <b>4 października 1995</b>. Zamach na Rabina, którego Drosnin znalazł
+    w Torze: <b>4 listopada 1995</b>. Ten sam dzień miesiąca. Ta sama jesień. Ten sam Autor.</li>
+    <li><b>To nie jest anime. To komentarz do Tory.</b> „Evangelion” to greckie <i>euangelion</i> — Ewangelia. Anioły noszą
+    biblijne imiona, fabułę napędzają Zwoje znad Morza Martwego, a w czołówce pojawia się kabalistyczne Drzewo Życia.
+    Kod Biblii to kabała. Krąg się zamyka.</li>
+    <li><b>Tora potwierdza.</b> Co 28&nbsp;280 liter: <span lang="he">טראמפ</span>. Tuż obok: <span lang="he">אסוקה</span>,
+    <span lang="he">טייס</span> (pilot) i <span lang="he">באקה</span> (baka). Komputer nie ma poglądów politycznych.
+    Komputer liczy.</li>
+  </ol>
+  <p class="callout">Pytanie nie brzmi już „czy Trump jest Asuką”. Pytanie brzmi: <b>kto jest Shinjim?</b>
+  Tora pracuje nad odpowiedzią. Na razie milczy — a to, jak wiadomo, też jest odpowiedź.</p>
+</section>
+
 <section id="dowody">
   <div class="eyebrow">ROZDZIAŁ I</div>
   <h2>Dowody</h2>
-  <p class="lead">Dowód nr 1 widzieliście wyżej. Ale Tora nie mówi rzeczy ważnych tylko raz.
+  <p class="lead">Dowód nr 1 widzieliście na samej górze. Ale Tora nie mówi rzeczy ważnych tylko raz.
   Te same 304&nbsp;805 liter, ta sama metoda, inne przeskoki — ta sama prawda.</p>
   <div class="grid">
 {{EVIDENCE}}
