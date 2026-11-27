@@ -25,9 +25,18 @@ class Meme:
     key: str
     key_pl: str
     related: dict[str, str]
+    required: tuple = ()      # bez tych słów obrazek się nie liczy
+    max_hits: int = 200
+    max_n: int = 3
 
 
 MEMES = [
+    Meme("asuka", "Trump jest Asuką Langley Soryu", "טראמפ", "Trump",
+         {"אסוקה": "Asuka", "לנגלי": "Langley", "טייס": "pilot", "באקה": "baka"},
+         required=("אסוקה",), max_hits=1000, max_n=10),
+    Meme("eva", "Asuka pilotuje robota przeciw Aniołom", "אסוקה", "Asuka",
+         {"רובוט": "robot", "מלאכים": "Anioły", "יחידה": "jednostka", "טוקיו": "Tokio"},
+         required=("רובוט",), max_hits=2000, max_n=10),
     Meme("trump", "Trump jest dziewczynką z anime", "טראמפ", "Trump",
          {"אנימה": "anime", "ילדה": "dziewczynka", "חמודה": "słodka", "קוואי": "kawaii"}),
     Meme("bibi", "Netanjahu jest femboyem", "נתניהו", "Netanjahu",
@@ -75,11 +84,13 @@ def init():
 
 
 def run(m: Meme):
-    keys = find_els(T, m.key, min_skip=2, max_hits=200)
+    keys = find_els(T, m.key, min_skip=2, max_hits=m.max_hits)
     best = None
     for kh in keys:
-        for w in candidate_widths(kh.skip):
+        for w in candidate_widths(kh.skip, max_n=m.max_n):
             r = analyze_key_hit(T, kh, list(m.related), width=w)
+            if any(t.hit is None for t in r.terms if t.term in m.required):
+                continue
             if best is None or r.score < best.score:
                 best = r
     res = {"id": m.id, "title": m.title, "key": m.key, "key_pl": m.key_pl,

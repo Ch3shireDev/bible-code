@@ -1,5 +1,79 @@
 [
  {
+  "id": "asuka",
+  "title": "Trump jest Asuką Langley Soryu",
+  "key": "טראמפ",
+  "key_pl": "Trump",
+  "n_key": 960,
+  "expected_key": 941.6228621009067,
+  "skip": -28280,
+  "width": 5656,
+  "where": "Księga Kapłańska, 52% księgi",
+  "terms": [
+   {
+    "term": "אסוקה",
+    "pl": "Asuka",
+    "skip": 5652,
+    "area": 357
+   },
+   {
+    "term": "לנגלי",
+    "pl": "Langley",
+    "skip": null,
+    "area": null
+   },
+   {
+    "term": "טייס",
+    "pl": "pilot",
+    "skip": -16965,
+    "area": 378
+   },
+   {
+    "term": "באקה",
+    "pl": "baka",
+    "skip": 28278,
+    "area": 154
+   }
+  ]
+ },
+ {
+  "id": "eva",
+  "title": "Asuka pilotuje robota przeciw Aniołom",
+  "key": "אסוקה",
+  "key_pl": "Asuka",
+  "n_key": 1873,
+  "expected_key": 1759.855930819874,
+  "skip": 18670,
+  "width": 1867,
+  "where": "Księga Wyjścia, 85% księgi",
+  "terms": [
+   {
+    "term": "רובוט",
+    "pl": "robot",
+    "skip": -3733,
+    "area": 369
+   },
+   {
+    "term": "מלאכים",
+    "pl": "Anioły",
+    "skip": 1,
+    "area": 816
+   },
+   {
+    "term": "יחידה",
+    "pl": "jednostka",
+    "skip": 11200,
+    "area": 516
+   },
+   {
+    "term": "טוקיו",
+    "pl": "Tokio",
+    "skip": null,
+    "area": null
+   }
+  ]
+ },
+ {
   "id": "trump",
   "title": "Trump jest dziewczynką z anime",
   "key": "טראמפ",
